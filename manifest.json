@@ -1,0 +1,11 @@
+{
+  "name": "Fuel & Fit Nutrition Tracker",
+  "short_name": "Fuel & Fit",
+  "description": "Personal nutrition, activity, alcohol, workout, and weight tracking.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#10171c",
+  "theme_color": "#11181d",
+  "orientation": "portrait",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
